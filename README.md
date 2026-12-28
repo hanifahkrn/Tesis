@@ -3,7 +3,7 @@
 - NPM  : 140720250014
 - Program Studi : Statistika Terapan, FMIPA Universitas Padjadjaran
 
-## 🧩 Judul Skripsi
+## 🧬 Judul Skripsi
 Model Hybrid MA(L) Hidden Markov Model-XGBoost untuk Prediksi Universal Thermal Climate Index Melalui Ekstraksi Latent Thermal State
 
 ## 🗂️ Struktur Repository
